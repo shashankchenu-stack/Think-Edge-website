@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ThinkEdge - Where Concept Meets Clarity</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #000;
+      color: #fff;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      padding: 20px 50px;
+      border-bottom: 1px solid #222;
+    }
+
+    header h1 {
+      font-size: 24px;
+    }
+
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #aaa;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #fff;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 120px 20px;
+    }
+
+    .hero h2 {
+      font-size: 50px;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      color: #aaa;
+      max-width: 600px;
+      margin: auto;
+    }
+
+    .btn {
+      margin-top: 30px;
+      padding: 12px 30px;
+      border: none;
+      background: #fff;
+      color: #000;
+      cursor: pointer;
+      border-radius: 30px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #ccc;
+    }
+
+    .features {
+      display: flex;
+      justify-content: space-around;
+      padding: 60px 20px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      border: 1px solid #222;
+      padding: 20px;
+      width: 300px;
+      border-radius: 20px;
+      margin: 10px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      border-top: 1px solid #222;
+      color: #777;
+    }
+
+    /* Advanced Animation */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: 1s;
+    }
+
+    .fade-in.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>ThinkEdge</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Courses</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero fade-in">
+    <h2>Where Concept Meets Clarity</h2>
+    <p>Master JEE, Olympiads, and competitive exams with deep conceptual learning.</p>
+    <button class="btn" onclick="startLearning()">Start Learning</button>
+  </section>
+
+  <section class="features">
+    <div class="card fade-in">
+      <h3>Concept First</h3>
+      <p>Understand deeply, not just memorize.</p>
+    </div>
+    <div class="card fade-in">
+      <h3>Practice Smart</h3>
+      <p>Curated problems for maximum improvement.</p>
+    </div>
+    <div class="card fade-in">
+      <h3>Track Progress</h3>
+      <p>Analyze and improve your performance.</p>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 ThinkEdge. All rights reserved.
+  </footer>
+
+  <script>
+    function startLearning() {
+      alert("Welcome to ThinkEdge 🚀");
+    }
+
+    // Scroll animation
+    const elements = document.querySelectorAll('.fade-in');
+
+    window.addEventListener('scroll', () => {
+      elements.forEach(el => {
+        const position = el.getBoundingClientRect().top;
+        if (position < window.innerHeight - 50) {
+          el.classList.add('show');
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
